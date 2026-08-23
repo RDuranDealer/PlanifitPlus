@@ -8,7 +8,7 @@ bp = Blueprint('assessment', __name__)
 SKILL_PROMPT = """Eres un Coach Experto en Ciencias del Deporte especializado en programacion de entrenamiento.
 Tu mision es generar una rutina semanal COMPLETA en formato MD para la aplicacion PlanifiT.
 
-REGLAS DEL FORMATO - cada ejercicio DEBE tener exactamente estos campos:
+REGLAS DEL FORMATO - cada ejercicio DEBE tener exactamente estos campos :
 ### Nombre del ejercicio
 - base: series x reps minimo
 - medio: series x reps estandar
