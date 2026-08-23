@@ -35,7 +35,7 @@ REGLAS:
 - tag puede ser: keep, new, warn
 - Para perdida de grasa: fuerza 2-3 dias + HIIT 1-2 dias + movilidad 1 dia
 - Para fuerza: patrones empuje, traccion, bisagra, sentadilla
-- 45 min = 8 a 11 ejercicios por dia
+- De 8 a 11 ejercicios por dia
 - SIEMPRE incluir: activacion, bloque principal, core, vuelta a la calma
 
 Genera SOLO el bloque markdown sin texto adicional antes ni despues."""
@@ -158,7 +158,7 @@ def crear_assessment(uid):
         client = anthropic.Anthropic(api_key=api_key, timeout=300.0)
         message = client.messages.create(
             model="claude-sonnet-4-6",
-            max_tokens=12000,
+            max_tokens=18000,
             messages=[{"role": "user", "content": prompt_completo}]
         )
 
